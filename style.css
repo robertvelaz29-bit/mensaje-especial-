@@ -1,0 +1,63 @@
+#corazon-centro {
+    display: block;
+    margin: 18px auto 0 auto;
+    width: 48px;
+    height: 48px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+body {
+    background: #000;
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    overflow: hidden;
+}
+
+.mensaje-container {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(255, 0, 0, 0.2);
+    text-align: center;
+    position: relative;
+    z-index: 1;
+}
+
+#mensaje {
+    color: #ff2222;
+    font-size: 2.5rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px #ff2222, 0 0 20px #ff2222;
+}
+
+/* Animación de rosas flotando */
+.rosa {
+    position: fixed;
+    width: 60px;
+    height: 60px;
+    pointer-events: none;
+    z-index: 0;
+    animation: flotarRosa 10s linear infinite;
+}
+
+@keyframes flotarRosa {
+    0% {
+        transform: translateY(100vh) scale(0.7) rotate(0deg);
+        opacity: 0.7;
+    }
+
+    80% {
+        opacity: 0.8;
+    }
+
+    100% {
+        transform: translateY(-10vh) scale(1.1) rotate(360deg);
+        opacity: 0;
+    }
+}
